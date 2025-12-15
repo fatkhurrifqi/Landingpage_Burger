@@ -1,0 +1,467 @@
+:root {
+  --color--: #c7253e;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  border: none;
+  outline: none;
+  list-style: none;
+  text-decoration: none;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  overflow-x: hidden;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+section,
+main {
+  padding: 8rem 20% 1.4rem;
+  background-color: #f1f1f1;
+}
+
+#hamburger-menu {
+  display: none;
+  font-size: 2rem;
+  cursor: pointer;
+  color: var(--color--);
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-around;
+  height: 80px;
+  align-items: center;
+  padding: 0 10rem;
+  background-color: #dddddd;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.5); /* Properti bayangan */
+  position: fixed;
+  z-index: 99999;
+  width: 100%;
+}
+
+.navbar .logo {
+  color: var(--color--);
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.navbar .navbar-nav {
+  gap: 3rem;
+  display: flex;
+}
+
+.navbar .navbar-nav a {
+  color: var(--color--);
+  font-size: 1.2rem;
+  font-weight: 500;
+  transition: all 0.5s ease;
+  -webkit-transition: all 0.5s ease;
+  -moz-transition: all 0.5s ease;
+  -ms-transition: all 0.5s ease;
+  -o-transition: all 0.5s ease;
+  position: relative;
+}
+
+.navbar .navbar-nav a:hover {
+  color: #e85c0d;
+  transition: all 0.5s ease;
+  -webkit-transition: all 0.5s ease;
+  -moz-transition: all 0.5s ease;
+  -ms-transition: all 0.5s ease;
+  -o-transition: all 0.5s ease;
+}
+
+.navbar .navbar-nav a::after {
+  content: ''; /* Pseudo-element untuk garis bawah */
+  position: absolute;
+  width: 0; /* Awalnya lebar garis bawah adalah 0 */
+  height: 4px; /* Tinggi garis bawah */
+  background-color: #e85c0d; /* Warna garis bawah */
+  left: 50%; /* Mulai dari tengah */
+  bottom: -2px; /* Garis bawah berada sedikit di bawah teks */
+  transition: width 0.3s ease-in-out, left 0.3s ease-in-out; /* Efek transisi */
+}
+
+.navbar .navbar-nav a:hover::after {
+  width: 100%; /* Saat di-hover, garis bawah membentang */
+  left: 0;
+}
+
+/* Home */
+.home,
+.about,
+main {
+  /* min-height: 80vh; */
+  width: 100%;
+  /* padding: 0; */
+  position: relative;
+}
+
+.home,
+main,
+.about .content {
+  /* position: relative; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.home article,
+.about .content .col,
+.contact .content col {
+  color: var(--color--);
+  width: 100%;
+  line-height: 2;
+}
+
+.home article h1 {
+  font-size: 4rem;
+  font-weight: 700;
+}
+
+.home article h3 {
+  font-size: 1.5rem;
+  font-weight: 500;
+  margin: 10px 0;
+  color: #353535;
+  /* line-height: 2; */
+}
+
+.home article a {
+  padding: 10px 20px;
+  background-color: var(--color--);
+  color: #fff;
+  border-radius: 20px;
+  -webkit-border-radius: 20px;
+  -moz-border-radius: 20px;
+  -ms-border-radius: 20px;
+  -o-border-radius: 20px;
+  margin-top: 1rem;
+  font-size: 1.2rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.home aside {
+  width: 90%;
+}
+
+.home aside img {
+  margin-left: 3rem;
+  width: 90%;
+  transform: rotate(15deg);
+  -webkit-transform: rotate(15deg);
+  -moz-transform: rotate(15deg);
+  -ms-transform: rotate(15deg);
+  -o-transform: rotate(15deg);
+}
+
+/* Tentang Kami */
+.about .content .col aside {
+  width: 90%;
+}
+
+.about .content .col aside img {
+  width: 100%;
+}
+
+.about .content .col h4 {
+  color: var(--color--);
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+.about .content .col h1 {
+  color: #16423c;
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+.about .content .col p {
+  color: #999;
+  font-size: 1.2rem;
+  font-weight: 400;
+}
+
+/* Menu */
+.menu {
+  text-align: center;
+  position: relative;
+  min-height: auto;
+}
+
+.menu h3 {
+  color: var(--color--);
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+
+.menu h1 {
+  color: #16423c;
+  font-size: 2.5rem;
+  font-weight: 600;
+}
+
+.menu .card-menu {
+  text-align: left;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: 5rem;
+  gap: 3rem;
+}
+
+.menu .card-menu .card {
+  position: relative;
+  /*width: 5rem;
+  */
+  background-color: #fff;
+  box-shadow: 0px 3px 5px rgba(0, 0, 0, 0.5);
+  height: auto;
+  padding: 20px 40px;
+  border-radius: 10px;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
+  -o-border-radius: 10px;
+}
+
+menu .card-menu .card aside {
+  width: 100%;
+}
+
+.menu .card-menu .card aside img {
+  display: flex;
+  margin: 0 auto;
+  width: 10rem;
+  height: 10rem;
+}
+
+.menu .card-menu .card .content h1 {
+  font-size: 1.2rem;
+  color: var(--color--);
+  margin-top: 2rem;
+  font-weight: 700;
+}
+
+.menu .card-menu .card .content p {
+  font-size: 1rem;
+  color: #999;
+  font-weight: 400;
+  line-height: 1.5;
+  margin: 10px 0;
+}
+
+.menu .card-menu .card .content h5 {
+  font-size: 1rem;
+  color: #525252;
+  font-weight: 600;
+  margin-bottom: 2rem;
+}
+
+.menu .card-menu .card .content a {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  padding: 10px 20px;
+  background-color: var(--color--);
+  color: #fff;
+  border-top-left-radius: 10px;
+  border-end-end-radius: 10px;
+}
+
+/* Contact */
+
+.contact .content {
+  position: relative;
+  display: flex;
+  padding: 0;
+  width: 100%;
+  /* justify-content: center; */
+  align-items: center;
+}
+
+.contact .content .col h3 {
+  font-size: 1.2rem;
+  color: var(--color--);
+  font-weight: 500;
+}
+
+.contact .content .col h1 {
+  font-size: 2.5rem;
+  color: #383838;
+  margin-top: 1.5rem;
+  font-weight: 700;
+}
+
+.contact .content .col button {
+  position: absolute;
+  right: 0;
+  background-color: var(--color--);
+  color: #fff;
+  padding: 20px 30px;
+  font-size: 1rem;
+  font-weight: 700;
+  border-radius: 8px;
+  -webkit-border-radius: 8px;
+  -moz-border-radius: 8px;
+  -ms-border-radius: 8px;
+  -o-border-radius: 8px;
+  cursor: pointer;
+}
+
+.contact .content .col button:hover {
+  background-color: #ae192f;
+}
+
+/* Footer */
+/* article {
+  background-color: #f1f1f1;
+  /* padding: 2rem 0; */
+/* padding: 8rem 20% 1.4rem;  */
+
+footer {
+  justify-content: space-around;
+  display: flex;
+  padding: 8rem 20% 1.4rem;
+  background-color: #f1f1f1;
+}
+
+footer ul h1 {
+  color: #333333;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 3rem;
+}
+
+footer ul li {
+  margin: 10px 0;
+  /* gap: 20px; */
+  font-size: 1.2rem;
+  color: #999;
+  cursor: pointer;
+}
+
+footer ul li:hover {
+  color: var(--color--);
+}
+
+footer ul li a {
+  margin-right: 20px;
+}
+
+/* Responsive */
+/* Laptop */
+@media screen and (max-width: 990px) {
+  html {
+    font-size: 75%;
+  }
+
+  .navbar {
+    padding: 0;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  html {
+    font-size: 70%;
+  }
+
+  .home {
+    display: block;
+    /* text-align: center; */
+  }
+
+  .home aside {
+    margin-top: 5rem;
+  }
+
+  #hamburger-menu {
+    display: flex;
+  }
+
+  .navbar .navbar-nav {
+    position: absolute;
+    top: 100%;
+    right: -100%;
+    background-color: #dddddd;
+    width: 30rem;
+    height: 100vh;
+    transition: all 0.5s ease;
+    -webkit-transition: all 0.5s ease;
+    -moz-transition: all 0.5s ease;
+    -ms-transition: all 0.5s ease;
+    -o-transition: all 0.5s ease;
+    display: block;
+  }
+
+  .navbar .navbar-nav.active {
+    right: 0;
+    transition: all 0.5s ease;
+    -webkit-transition: all 0.5s ease;
+    -moz-transition: all 0.5s ease;
+    -ms-transition: all 0.5s ease;
+    -o-transition: all 0.5s ease;
+  }
+
+  .navbar .navbar-nav a {
+    width: 100%;
+    display: block;
+    text-align: center;
+    color: var(--color--);
+    margin: 3rem 0;
+    font-size: 1.5rem;
+  }
+
+  .navbar .navbar-nav a::after {
+    content: '';
+    justify-content: center;
+    position: absolute;
+    width: 0;
+    height: 4px;
+    background-color: #e85c0d;
+    display: block;
+    bottom: -2px;
+  }
+
+  .navbar .navbar-nav a:hover::after {
+    width: 100%; /* Saat di-hover, garis bawah membentang */
+  }
+
+  .about .content {
+    display: block;
+    text-align: center;
+  }
+
+  .about .content .col h4 {
+    font-size: 2rem;
+  }
+
+  .about .content .col h1 {
+    font-size: 3rem;
+    font-weight: bold;
+  }
+
+  .about .content .col p {
+    font-size: 1.2rem;
+  }
+
+  .menu .card-menu {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
+
+@media screen and (max-width: 450px) {
+  html {
+    font-size: 65%;
+  }
+}
